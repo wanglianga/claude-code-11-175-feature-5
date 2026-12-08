@@ -12,4 +12,4 @@ fi
 # Playwright 定位预装 Chromium（chromium-1255）。
 export PLAYWRIGHT_BROWSERS_PATH="${PLAYWRIGHT_BROWSERS_PATH:-$HOME/.cache/ms-playwright}"
 
-/opt/node-22/bin/node tests/run-checks.mjs
+/opt/node-22/bin/node tests/run-checks.mjs 2>&1 | tee records/check-run.log

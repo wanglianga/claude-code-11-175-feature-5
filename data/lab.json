@@ -1,33 +1,31 @@
 {
-  "delay_ms": {
-    "/api/inbox/A": 120,
-    "/api/inbox/B": 80,
-    "/api/mail/A/1": 420,
-    "/api/mail/A/2": 150,
-    "/api/mail/B/1": 80,
-    "/api/mail/B/2": 80
+ "delay_ms": {
+  "/api/updates": 220,
+  "/api/updates?batch=2": 2000
+ },
+ "accounts": {
+  "owner": {
+   "name": "休假所有者",
+   "address": "owner@example.test"
   },
-  "accounts": {
-    "A": {"name": "客服甲", "address": "agent-a@example.test"},
-    "B": {"name": "客服乙", "address": "agent-b@example.test"},
-    "from": {"name": "客户箱", "address": "customer@example.test"},
-    "bcc": {"name": "密送箱", "address": "audit-bcc@example.test"}
+  "agent": {
+   "name": "代理人甲",
+   "address": "agent-a@example.test"
   },
-  "origin": {
-    "id": "C1",
-    "from": "from",
-    "to": ["A", "B"],
-    "bcc": ["bcc"],
-    "subject": "补寄申请"
-  },
-  "mailboxes": {
-    "A": [
-      {"n": 1, "id": "A1", "file": "A1.json", "attachment": "A1.txt"},
-      {"n": 2, "id": "A2", "file": "A2.json", "attachment": "A2.txt"}
-    ],
-    "B": [
-      {"n": 1, "id": "B1", "file": "B1.json", "attachment": "B1.txt"},
-      {"n": 2, "id": "B2", "file": "B2.json", "attachment": "B2.txt"}
-    ]
+  "customer": {
+   "name": "客户箱",
+   "address": "customer@example.test"
   }
+ },
+ "ticket": {
+  "id": "V7",
+  "subject": "补寄申请",
+  "delegatedTo": "agent",
+  "scopeNote": "所有者休假期间仅交出事务 V7；代理人甲以本人账号读取业务片段并拟稿，发送须所有者另行确认。"
+ },
+ "historyFile": "history-v7.json",
+ "updates": {
+  "1": "updates-1.json",
+  "2": "updates-2.json"
+ }
 }

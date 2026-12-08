@@ -1,678 +1,317 @@
 [
-  {
-    "scenario": "s1-cold-open",
-    "method": "GET",
-    "url": "/",
-    "status": 200,
-    "bytes": 3326,
-    "contentType": "text/html; charset=utf-8"
-  },
-  {
-    "scenario": "s1-cold-open",
-    "method": "GET",
-    "url": "/app.js",
-    "status": 200,
-    "bytes": 12084,
-    "contentType": "application/javascript; charset=utf-8"
-  },
-  {
-    "scenario": "s1-cold-open",
-    "method": "GET",
-    "url": "/api/accounts",
-    "status": 200,
-    "bytes": 552,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s1-cold-open",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2a-only-first",
-    "method": "GET",
-    "url": "/",
-    "status": 200,
-    "bytes": 3326,
-    "contentType": "text/html; charset=utf-8"
-  },
-  {
-    "scenario": "s2a-only-first",
-    "method": "GET",
-    "url": "/app.js",
-    "status": 200,
-    "bytes": 12084,
-    "contentType": "application/javascript; charset=utf-8"
-  },
-  {
-    "scenario": "s2a-only-first",
-    "method": "GET",
-    "url": "/api/accounts",
-    "status": 200,
-    "bytes": 552,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2a-only-first",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2a-only-first",
-    "method": "GET",
-    "url": "/api/mail/A/1",
-    "status": 200,
-    "bytes": 14856,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2a-only-first",
-    "method": "POST",
-    "url": "/api/read/A/1",
-    "status": 200,
-    "bytes": 40,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2a-only-first",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2b-open-second",
-    "method": "GET",
-    "url": "/",
-    "status": 200,
-    "bytes": 3326,
-    "contentType": "text/html; charset=utf-8"
-  },
-  {
-    "scenario": "s2b-open-second",
-    "method": "GET",
-    "url": "/app.js",
-    "status": 200,
-    "bytes": 12084,
-    "contentType": "application/javascript; charset=utf-8"
-  },
-  {
-    "scenario": "s2b-open-second",
-    "method": "GET",
-    "url": "/api/accounts",
-    "status": 200,
-    "bytes": 552,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2b-open-second",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2b-open-second",
-    "method": "GET",
-    "url": "/api/mail/A/1",
-    "status": 200,
-    "bytes": 14856,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2b-open-second",
-    "method": "POST",
-    "url": "/api/read/A/1",
-    "status": 200,
-    "bytes": 40,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2b-open-second",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2b-open-second",
-    "method": "GET",
-    "url": "/api/mail/A/2",
-    "status": 200,
-    "bytes": 29256,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2b-open-second",
-    "method": "POST",
-    "url": "/api/read/A/2",
-    "status": 200,
-    "bytes": 46,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s2b-open-second",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 295,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "GET",
-    "url": "/",
-    "status": 200,
-    "bytes": 3326,
-    "contentType": "text/html; charset=utf-8"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "GET",
-    "url": "/app.js",
-    "status": 200,
-    "bytes": 12084,
-    "contentType": "application/javascript; charset=utf-8"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "GET",
-    "url": "/api/accounts",
-    "status": 200,
-    "bytes": 552,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "GET",
-    "url": "/api/mail/A/1",
-    "failed": "net::ERR_ABORTED"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "GET",
-    "url": "/api/inbox/B",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "GET",
-    "url": "/api/mail/B/1",
-    "status": 200,
-    "bytes": 14856,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "POST",
-    "url": "/api/read/B/1",
-    "status": 200,
-    "bytes": 40,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "GET",
-    "url": "/api/inbox/B",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "GET",
-    "url": "/api/attachment/B/1",
-    "status": 200,
-    "bytes": 12,
-    "contentType": "text/plain"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "POST",
-    "url": "/api/send",
-    "status": 200,
-    "bytes": 426,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s3-race-switch",
-    "method": "GET",
-    "url": "/api/inbox/B",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "GET",
-    "url": "/",
-    "status": 200,
-    "bytes": 3326,
-    "contentType": "text/html; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "GET",
-    "url": "/app.js",
-    "status": 200,
-    "bytes": 12084,
-    "contentType": "application/javascript; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "GET",
-    "url": "/api/accounts",
-    "status": 200,
-    "bytes": 552,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "GET",
-    "url": "/api/mail/A/2",
-    "status": 200,
-    "bytes": 29256,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "POST",
-    "url": "/api/read/A/2",
-    "status": 200,
-    "bytes": 40,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "GET",
-    "url": "/api/inbox/B",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "GET",
-    "url": "/api/mail/B/2",
-    "status": 200,
-    "bytes": 29256,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "POST",
-    "url": "/api/read/B/2",
-    "status": 200,
-    "bytes": 40,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s4-same-name-ownership",
-    "method": "GET",
-    "url": "/api/inbox/B",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/",
-    "status": 200,
-    "bytes": 3326,
-    "contentType": "text/html; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/app.js",
-    "status": 200,
-    "bytes": 12084,
-    "contentType": "application/javascript; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/api/accounts",
-    "status": 200,
-    "bytes": 552,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/api/mail/A/1",
-    "status": 200,
-    "bytes": 14856,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "POST",
-    "url": "/api/read/A/1",
-    "status": 200,
-    "bytes": 40,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "POST",
-    "url": "/api/send",
-    "status": 200,
-    "bytes": 362,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/api/mail/A/2",
-    "status": 200,
-    "bytes": 29256,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "POST",
-    "url": "/api/read/A/2",
-    "status": 200,
-    "bytes": 46,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "POST",
-    "url": "/api/send",
-    "status": 200,
-    "bytes": 426,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 295,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 295,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/api/inbox/from",
-    "status": 200,
-    "bytes": 840,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s5-reply-routing",
-    "method": "GET",
-    "url": "/api/inbox/bcc",
-    "status": 200,
-    "bytes": 487,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/",
-    "status": 200,
-    "bytes": 3326,
-    "contentType": "text/html; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/app.js",
-    "status": 200,
-    "bytes": 12084,
-    "contentType": "application/javascript; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/api/accounts",
-    "status": 200,
-    "bytes": 552,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/api/mail/A/1",
-    "status": 200,
-    "bytes": 14856,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "POST",
-    "url": "/api/read/A/1",
-    "status": 200,
-    "bytes": 40,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/api/inbox/B",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/api/inbox/from",
-    "status": 200,
-    "bytes": 112,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/api/inbox/bcc",
-    "status": 200,
-    "bytes": 487,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/api/inbox/B",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s6-read-boundary",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "GET",
-    "url": "/",
-    "status": 200,
-    "bytes": 3326,
-    "contentType": "text/html; charset=utf-8"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "GET",
-    "url": "/app.js",
-    "status": 200,
-    "bytes": 12084,
-    "contentType": "application/javascript; charset=utf-8"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "GET",
-    "url": "/api/accounts",
-    "status": 200,
-    "bytes": 552,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 293,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "GET",
-    "url": "/api/mail/A/1",
-    "failed": "net::ERR_ABORTED"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "GET",
-    "url": "/api/mail/A/2",
-    "status": 200,
-    "bytes": 29256,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "POST",
-    "url": "/api/read/A/2",
-    "status": 200,
-    "bytes": 40,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "GET",
-    "url": "/api/attachment/A/2",
-    "status": 200,
-    "bytes": 12,
-    "contentType": "text/plain"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "POST",
-    "url": "/api/send",
-    "status": 200,
-    "bytes": 344,
-    "contentType": "application/json; charset=utf-8"
-  },
-  {
-    "scenario": "s7-same-box-race",
-    "method": "GET",
-    "url": "/api/inbox/A",
-    "status": 200,
-    "bytes": 294,
-    "contentType": "application/json; charset=utf-8"
-  }
+ {
+  "scenario": "s1-agent-scope",
+  "method": "GET",
+  "url": "/?autopoll=0",
+  "status": 200,
+  "bytes": 5203
+ },
+ {
+  "scenario": "s1-agent-scope",
+  "method": "GET",
+  "url": "/app.js",
+  "status": 200,
+  "bytes": 15907
+ },
+ {
+  "scenario": "s1-agent-scope",
+  "method": "GET",
+  "url": "/api/meta",
+  "status": 200,
+  "bytes": 534
+ },
+ {
+  "scenario": "s1-agent-scope",
+  "method": "GET",
+  "url": "/api/history?as=agent",
+  "status": 200,
+  "bytes": 2249
+ },
+ {
+  "scenario": "s2-batch-focus-dom",
+  "method": "GET",
+  "url": "/",
+  "status": 200,
+  "bytes": 5203
+ },
+ {
+  "scenario": "s2-batch-focus-dom",
+  "method": "GET",
+  "url": "/app.js",
+  "status": 200,
+  "bytes": 15907
+ },
+ {
+  "scenario": "s2-batch-focus-dom",
+  "method": "GET",
+  "url": "/api/meta",
+  "status": 200,
+  "bytes": 534
+ },
+ {
+  "scenario": "s2-batch-focus-dom",
+  "method": "GET",
+  "url": "/api/history?as=agent",
+  "status": 200,
+  "bytes": 2249
+ },
+ {
+  "scenario": "s2-batch-focus-dom",
+  "method": "POST",
+  "url": "/api/notes",
+  "status": 200,
+  "bytes": 12
+ },
+ {
+  "scenario": "s2-batch-focus-dom",
+  "method": "GET",
+  "url": "/api/updates?as=agent&batch=1",
+  "status": 200,
+  "bytes": 1341
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/",
+  "status": 200,
+  "bytes": 5203
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/app.js",
+  "status": 200,
+  "bytes": 15907
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/meta",
+  "status": 200,
+  "bytes": 534
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/history?as=agent",
+  "status": 200,
+  "bytes": 2368
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/updates?as=agent&batch=1",
+  "status": 200,
+  "bytes": 1341
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/state?as=owner",
+  "status": 200,
+  "bytes": 157
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/history?as=owner",
+  "status": 200,
+  "bytes": 2464
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "POST",
+  "url": "/api/grant",
+  "status": 200,
+  "bytes": 29
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/state?as=owner",
+  "status": 200,
+  "bytes": 156
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/history?as=owner",
+  "status": 200,
+  "bytes": 2464
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/meta",
+  "status": 200,
+  "bytes": 533
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "POST",
+  "url": "/api/draft",
+  "status": 200,
+  "bytes": 23
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "POST",
+  "url": "/api/send",
+  "status": 200,
+  "bytes": 451
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "POST",
+  "url": "/api/draft",
+  "status": 200,
+  "bytes": 23
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/state?as=owner",
+  "status": 200,
+  "bytes": 639
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/history?as=owner",
+  "status": 200,
+  "bytes": 2464
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "POST",
+  "url": "/api/revoke",
+  "status": 200,
+  "bytes": 29
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/state?as=owner",
+  "status": 200,
+  "bytes": 639
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/history?as=owner",
+  "status": 200,
+  "bytes": 2464
+ },
+ {
+  "scenario": "s3-grant-send-revoke",
+  "method": "GET",
+  "url": "/api/updates?as=agent&batch=2",
+  "status": 403,
+  "bytes": 77
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/",
+  "status": 200,
+  "bytes": 5203
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/app.js",
+  "status": 200,
+  "bytes": 15907
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/meta",
+  "status": 200,
+  "bytes": 533
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/history?as=agent",
+  "status": 403,
+  "bytes": 77
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/state?as=owner",
+  "status": 200,
+  "bytes": 639
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/history?as=owner",
+  "status": 200,
+  "bytes": 2464
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/updates?as=owner&batch=1",
+  "status": 200,
+  "bytes": 1567
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/state?as=owner",
+  "status": 200,
+  "bytes": 639
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/history?as=owner",
+  "status": 200,
+  "bytes": 2464
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/updates?as=owner&batch=2",
+  "status": 200,
+  "bytes": 254
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/state?as=owner",
+  "status": 200,
+  "bytes": 650
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/history?as=owner",
+  "status": 200,
+  "bytes": 2560
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "POST",
+  "url": "/api/handoff",
+  "status": 200,
+  "bytes": 3763
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/state?as=owner",
+  "status": 200,
+  "bytes": 1014
+ },
+ {
+  "scenario": "s4-owner-handoff",
+  "method": "GET",
+  "url": "/api/history?as=owner",
+  "status": 200,
+  "bytes": 2560
+ }
 ]

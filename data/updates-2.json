@@ -1,0 +1,22 @@
+[
+ {
+  "kind": "ping"
+ },
+ {
+  "kind": "ping"
+ },
+ {
+  "kind": "ping"
+ },
+ {
+  "kind": "ping"
+ },
+ {
+  "kind": "body",
+  "id": "B3",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "客户补充回复（晚到）"
+ }
+]

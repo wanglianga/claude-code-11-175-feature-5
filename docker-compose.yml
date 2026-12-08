@@ -1,11 +1,11 @@
 services:
-  mail-workbench:
+  delegate-workbench:
     build: .
-    image: local-mail-workbench:2.0
-    container_name: local-mail-workbench
+    image: delegate-mail-workbench:1.0
+    container_name: delegate-mail-workbench
     ports:
       - "8000:8000"
     volumes:
-      # 持久化已读 / 回复副本状态，容器重建后仍保留。
+      # 持久化委托状态（授权/撤权/草稿/发件/接手记录），容器重建后仍保留。
       - ./records:/app/records
     restart: unless-stopped

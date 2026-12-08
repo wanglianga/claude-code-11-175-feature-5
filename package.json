@@ -1,9 +1,9 @@
 {
-  "name": "local-mail-workbench",
-  "version": "2.0.0",
+  "name": "delegate-mail-workbench",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "本地多账号邮件工作台（修订版）：懒加载、竞态隔离、独立副本与回复边界",
+  "description": "休假代办工作台：按事务限定的代办页，代理人以本人账号拟稿，所有者授权/撤权/接手",
   "scripts": {
     "serve": "python3 server/lab.py",
     "check": "bash tests/run.sh"

@@ -1,125 +1,25 @@
 {
-  "口径": "bytes 为 Playwright 实测响应体大小；HTML(/index.html) 与脚本(/app.js) 单独列示，不计入 24KiB 邮件资料上限",
-  "coldOpen": {
-    "邮件资料字节数": 845,
-    "上限24KiB": 24576,
-    "HTML字节": 3326,
-    "脚本字节": 12084,
-    "requests": [
-      {
-        "url": "/",
-        "bytes": 3326,
-        "status": 200
-      },
-      {
-        "url": "/app.js",
-        "bytes": 12084,
-        "status": 200
-      },
-      {
-        "url": "/api/accounts",
-        "bytes": 552,
-        "status": 200
-      },
-      {
-        "url": "/api/inbox/A",
-        "bytes": 293,
-        "status": 200
-      }
-    ]
+ "口径": "bytes 为 Playwright 实测响应体大小；按场景聚合",
+ "场景": {
+  "s1-agent-scope": {
+   "requests": 4,
+   "bytes": 23893,
+   "api": 2
   },
-  "onlyFirst": {
-    "冷开基线后增量字节": 15190,
-    "增量请求": [
-      {
-        "url": "/api/mail/A/1",
-        "bytes": 14856,
-        "status": 200
-      },
-      {
-        "url": "/api/read/A/1",
-        "bytes": 40,
-        "status": 200
-      },
-      {
-        "url": "/api/inbox/A",
-        "bytes": 294,
-        "status": 200
-      }
-    ],
-    "全部API": [
-      {
-        "url": "/api/accounts",
-        "bytes": 552,
-        "status": 200
-      },
-      {
-        "url": "/api/inbox/A",
-        "bytes": 293,
-        "status": 200
-      },
-      {
-        "url": "/api/mail/A/1",
-        "bytes": 14856,
-        "status": 200
-      },
-      {
-        "url": "/api/read/A/1",
-        "bytes": 40,
-        "status": 200
-      },
-      {
-        "url": "/api/inbox/A",
-        "bytes": 294,
-        "status": 200
-      }
-    ]
+  "s2-batch-focus-dom": {
+   "requests": 6,
+   "bytes": 25246,
+   "api": 4
   },
-  "secondMail": {
-    "第二封自身请求字节": 29302,
-    "第二封相关请求": [
-      {
-        "url": "/api/mail/A/2",
-        "bytes": 29256,
-        "status": 200
-      },
-      {
-        "url": "/api/read/A/2",
-        "bytes": 46,
-        "status": 200
-      }
-    ],
-    "再开第二封后的全部增量": [
-      {
-        "url": "/api/mail/A/1",
-        "bytes": 14856,
-        "status": 200
-      },
-      {
-        "url": "/api/read/A/1",
-        "bytes": 40,
-        "status": 200
-      },
-      {
-        "url": "/api/inbox/A",
-        "bytes": 294,
-        "status": 200
-      },
-      {
-        "url": "/api/mail/A/2",
-        "bytes": 29256,
-        "status": 200
-      },
-      {
-        "url": "/api/read/A/2",
-        "bytes": 46,
-        "status": 200
-      },
-      {
-        "url": "/api/inbox/A",
-        "bytes": 295,
-        "status": 200
-      }
-    ]
+  "s3-grant-send-revoke": {
+   "requests": 20,
+   "bytes": 37965,
+   "api": 18
+  },
+  "s4-owner-handoff": {
+   "requests": 15,
+   "bytes": 40294,
+   "api": 13
   }
+ }
 }

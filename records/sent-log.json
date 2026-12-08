@@ -1,0 +1,29 @@
+{
+ "说明": "实际发件记录（撤权前已发出的信件，服务端实测）",
+ "sent": [
+  {
+   "id": "S1",
+   "ticket": "V7",
+   "subject": "Re: 补寄申请",
+   "from": {
+    "id": "agent",
+    "name": "代理人甲",
+    "address": "agent-a@example.test"
+   },
+   "to": [
+    {
+     "id": "customer",
+     "name": "客户箱",
+     "address": "customer@example.test"
+    }
+   ],
+   "onBehalfOf": {
+    "id": "owner",
+    "name": "休假所有者",
+    "address": "owner@example.test"
+   },
+   "text": "首封回复：已收到补寄申请，本周内安排发出。",
+   "ts": 1796771767.1614323
+  }
+ ]
+}

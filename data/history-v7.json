@@ -1,0 +1,195 @@
+[
+ {
+  "kind": "body",
+  "id": "B1",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "首封业务信",
+  "handoverNotes": true
+ },
+ {
+  "kind": "body",
+  "id": "V7-1",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 1"
+ },
+ {
+  "kind": "body",
+  "id": "V7-2",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 2"
+ },
+ {
+  "kind": "body",
+  "id": "V7-3",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 3"
+ },
+ {
+  "kind": "body",
+  "id": "V7-4",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 4"
+ },
+ {
+  "kind": "body",
+  "id": "V7-5",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 5"
+ },
+ {
+  "kind": "body",
+  "id": "V7-6",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 6"
+ },
+ {
+  "kind": "body",
+  "id": "V7-7",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 7"
+ },
+ {
+  "kind": "body",
+  "id": "V7-8",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 8"
+ },
+ {
+  "kind": "body",
+  "id": "V7-9",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 9"
+ },
+ {
+  "kind": "body",
+  "id": "V7-10",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 10"
+ },
+ {
+  "kind": "body",
+  "id": "V7-11",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 11"
+ },
+ {
+  "kind": "body",
+  "id": "V7-12",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 12"
+ },
+ {
+  "kind": "body",
+  "id": "V7-13",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 13"
+ },
+ {
+  "kind": "body",
+  "id": "V7-14",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 14"
+ },
+ {
+  "kind": "body",
+  "id": "V7-15",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 15"
+ },
+ {
+  "kind": "body",
+  "id": "V7-16",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 16"
+ },
+ {
+  "kind": "body",
+  "id": "V7-17",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 17"
+ },
+ {
+  "kind": "body",
+  "id": "V7-18",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 18"
+ },
+ {
+  "kind": "body",
+  "id": "V7-19",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 19"
+ },
+ {
+  "kind": "body",
+  "id": "V7-20",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 20"
+ },
+ {
+  "kind": "body",
+  "id": "V7-21",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 21"
+ },
+ {
+  "kind": "body",
+  "id": "V7-22",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 22"
+ },
+ {
+  "kind": "body",
+  "id": "V7-23",
+  "ticket": "V7",
+  "shared": true,
+  "from": "customer",
+  "text": "已交接业务记录 23"
+ }
+]
